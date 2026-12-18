@@ -325,9 +325,7 @@
         .mini .stores { margin-top: 16px; }
         .mini .store { padding: 7px 12px; font-size: 13px; }
         .mini-shot { width: 110px; border-radius: 12px; box-shadow: var(--shadow); cursor: zoom-in; }
-        .mini.personal { grid-template-columns: 1fr; }
-        .mini .highlights { margin-bottom: 16px; }
-        .mini .highlights li { font-size: 14px; color: var(--muted); }
+        .more-title + .project { border-top: 0; padding-top: 8px; }
         .icon-tile {
             display: grid; place-items: center; font-size: 22px; color: #fff;
             background: var(--brand); border-color: transparent;
@@ -743,52 +741,83 @@
 
                 <!-- Personal projects -->
                 <h3 class="more-title reveal">Personal projects</h3>
-                <div class="more-grid">
-                    <div class="mini personal reveal" style="--brand:#7C4DFF">
-                        <div>
-                            <div class="project-head">
-                                <div class="app-icon icon-tile" aria-hidden="true"><i class="fas fa-mobile-screen"></i></div>
-                                <div>
-                                    <h3>VenOS</h3>
-                                    <span class="tag">Custom Android Launcher</span>
-                                </div>
-                            </div>
-                            <p>A custom home-screen launcher for my Xiaomi 15T Pro, built natively with Kotlin and Jetpack Compose. It has two modes: Standard for everyday use and Entertainment for music, video, and games.</p>
-                            <ul class="highlights">
-                                <li><i class="fas fa-circle-check"></i><span>Home editor with pages, folders, widgets, drag and drop, and config backup &amp; restore</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>Entertainment Mode with music controls, listening history, and game screen-time stats</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>Adaptive theme from wallpaper colors and animated weather from BMKG data</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>Navigation gestures through an Android AccessibilityService, covered by unit and on-device tests</span></li>
-                            </ul>
-                            <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Material 3</span><span class="chip">AccessibilityService</span></div>
-                            <div class="stores">
-                                <a class="store" href="https://github.com/mirfan23/VenOS" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
+
+                <!-- Auto Finance -->
+                <article class="project reveal" style="--brand:#2F6BD8">
+                    <div>
+                        <div class="project-head">
+                            <div class="app-icon icon-tile" aria-hidden="true"><i class="fas fa-wallet"></i></div>
+                            <div>
+                                <h3>Auto Finance</h3>
+                                <span class="tag">Personal Finance Tracker</span>
                             </div>
                         </div>
-                    </div>
-                    <div class="mini personal reveal" style="--brand:#16A34A">
-                        <div>
-                            <div class="project-head">
-                                <div class="app-icon icon-tile" aria-hidden="true"><i class="fas fa-wallet"></i></div>
-                                <div>
-                                    <h3>Auto Finance</h3>
-                                    <span class="tag">Personal Finance Tracker</span>
-                                </div>
-                            </div>
-                            <p>A Flutter app for Android that reads bank and e-wallet notifications and turns them into transactions automatically. All data stays on the device.</p>
-                            <ul class="highlights">
-                                <li><i class="fas fa-circle-check"></i><span>Native notification listener in Kotlin, with built-in parsers for BCA, Jago, GoPay, and ShopeePay</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>On-device AI model (LiteRT-LM) to read other sources, without sending notifications to a cloud service</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>Wallets, weekly and monthly budgets, cash-flow statistics, and CSV import/export</span></li>
-                                <li><i class="fas fa-circle-check"></i><span>Home-screen widget for balance and budget summaries</span></li>
-                            </ul>
-                            <div class="chips"><span class="chip">Flutter</span><span class="chip">Kotlin</span><span class="chip">Drift</span><span class="chip">LiteRT-LM</span></div>
-                            <div class="stores">
-                                <a class="store" href="https://github.com/mirfan23/auto_finance" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-                            </div>
+                        <p class="project-desc">A Flutter app for Android that reads bank and e-wallet notifications and turns them into transactions automatically. All data stays on the device.</p>
+                        <ul class="highlights">
+                            <li><i class="fas fa-circle-check"></i><span>Native notification listener in Kotlin, with built-in parsers for BCA, Jago, GoPay, and ShopeePay</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>On-device AI model (LiteRT-LM) to read other sources, without sending notifications to a cloud service</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>Wallets, weekly and monthly budgets, cash-flow statistics, and CSV import/export</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>Home-screen widget for balance and budget summaries</span></li>
+                        </ul>
+                        <div class="chips">
+                            <span class="chip">Flutter</span><span class="chip">Kotlin</span><span class="chip">Drift</span><span class="chip">LiteRT-LM</span>
+                        </div>
+                        <div class="stores">
+                            <a class="store" href="https://github.com/mirfan23/auto_finance" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
                         </div>
                     </div>
-                </div>
+                    <div class="project-media">
+                        <div class="shots">
+                            <img src="assets/projects/auto-finance/1.jpg" alt="Auto Finance weekly transactions recorded from notifications" loading="lazy">
+                            <img src="assets/projects/auto-finance/2.jpg" alt="Auto Finance monthly cash flow and six-month trends" loading="lazy">
+                            <img src="assets/projects/auto-finance/3.jpg" alt="Auto Finance spending breakdown by category" loading="lazy">
+                            <img src="assets/projects/auto-finance/4.jpg" alt="Auto Finance monthly budgets per category" loading="lazy">
+                            <img src="assets/projects/auto-finance/5.jpg" alt="Auto Finance wallets for BCA, Jago, GoPay, and ShopeePay" loading="lazy">
+                            <img src="assets/projects/auto-finance/6.jpg" alt="Auto Finance payday cycle summary" loading="lazy">
+                        </div>
+                        <p class="shots-hint"><i class="fas fa-hand-pointer"></i> Scroll or tap to enlarge</p>
+                    </div>
+                </article>
+
+                <!-- VenOS -->
+                <article class="project reveal" style="--brand:#7C4DFF">
+                    <div>
+                        <div class="project-head">
+                            <div class="app-icon icon-tile" aria-hidden="true"><i class="fas fa-mobile-screen"></i></div>
+                            <div>
+                                <h3>VenOS</h3>
+                                <span class="tag">Custom Android Launcher</span>
+                            </div>
+                        </div>
+                        <p class="project-desc">A custom home-screen launcher for my Xiaomi 15T Pro, built natively with Kotlin and Jetpack Compose. It has two modes: Standard for everyday use and Entertainment for music, video, and games.</p>
+                        <ul class="highlights">
+                            <li><i class="fas fa-circle-check"></i><span>VenOS Studio home editor with pages, folders, widgets, drag and drop, and config backup &amp; restore</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>Entertainment Mode with YouTube Music controls, listening history, and game play-time stats</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>Smart Space, a Control Center, adaptive theming from wallpaper colors, and animated weather from BMKG data</span></li>
+                            <li><i class="fas fa-circle-check"></i><span>Navigation gestures through an Android AccessibilityService, covered by unit and on-device tests</span></li>
+                        </ul>
+                        <div class="chips">
+                            <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Material 3</span><span class="chip">AccessibilityService</span>
+                        </div>
+                        <div class="stores">
+                            <a class="store" href="https://github.com/mirfan23/VenOS" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-media">
+                        <div class="shots">
+                            <img src="assets/projects/venos/1.jpg" alt="VenOS home screen with widgets and quick controls" loading="lazy">
+                            <img src="assets/projects/venos/2.jpg" alt="VenOS Entertainment Mode home" loading="lazy">
+                            <img src="assets/projects/venos/3.jpg" alt="VenOS game library and play-time statistics" loading="lazy">
+                            <img src="assets/projects/venos/4.jpg" alt="VenOS music player and listening statistics" loading="lazy">
+                            <img src="assets/projects/venos/5.jpg" alt="VenOS Smart Space with weather, app usage, and media cards" loading="lazy">
+                            <img src="assets/projects/venos/6.jpg" alt="VenOS Control Center" loading="lazy">
+                            <img src="assets/projects/venos/7.jpg" alt="VenOS home edit mode" loading="lazy">
+                            <img src="assets/projects/venos/8.jpg" alt="VenOS Studio settings" loading="lazy">
+                            <img src="assets/projects/venos/9.jpg" alt="VenOS app drawer with folders and tabs" loading="lazy">
+                        </div>
+                        <p class="shots-hint"><i class="fas fa-hand-pointer"></i> Scroll or tap to enlarge</p>
+                    </div>
+                </article>
             </div>
         </section>
 
